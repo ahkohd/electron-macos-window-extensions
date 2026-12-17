@@ -2,7 +2,7 @@
 # Manual changes might be lost - proceed with caution!
 
 __metadata:
-  version: 8
+  version: 10
   cacheKey: 10c0
 
 "@emnapi/core@npm:^1.5.0":
@@ -1050,6 +1050,13 @@ __metadata:
   languageName: node
   linkType: hard
 
+"@tybys/wasm-util@npm:^0.11.0":
+  version: 0.11.2
+  resolution: "@tybys/wasm-util@npm:0.11.2"
+  checksum: 10c0/ca8a69f1ae687b5b0095f34b47258b61b0fd11ce0d305a1dbade71d2de1e48859f07b34286bb39854f09e76a120a51d3748ede17bbb6f26acb92335a47d6a2d3
+  languageName: node
+  linkType: hard
+
 "ansi-escapes@npm:^4.3.2":
   version: 4.3.2
   resolution: "ansi-escapes@npm:4.3.2"
@@ -1233,7 +1240,7 @@ __metadata:
     "@emnapi/runtime": "npm:^1.5.0"
     "@napi-rs/cli": "npm:^3.2.0"
     "@taplo/cli": "npm:^0.7.0"
-    "@tybys/wasm-util": "npm:^0.10.0"
+    "@tybys/wasm-util": "npm:^0.11.0"
     chalk: "npm:^5.6.2"
     husky: "npm:^9.1.7"
     lint-staged: "npm:^16.1.6"
